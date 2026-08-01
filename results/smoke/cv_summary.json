@@ -1,0 +1,54 @@
+{
+  "config": {
+    "graph_dir": "C:\\Users\\28439\\Desktop\\论文复现\\data\\graphs",
+    "label_file": "C:\\Users\\28439\\Desktop\\论文复现\\data\\labels.csv",
+    "output_dir": "results\\smoke",
+    "folds": 2,
+    "epochs": 1,
+    "batch_size": 8,
+    "lr": 0.005,
+    "weight_decay": 0.0005,
+    "dropout": 0.15,
+    "hidden_channels": 64,
+    "out_channels": 32,
+    "seed": 42,
+    "device": "auto",
+    "limit_samples": 32
+  },
+  "n_samples": 32,
+  "fold_metrics": [
+    {
+      "accuracy": 0.3125,
+      "sensitivity": 0.0,
+      "specificity": 1.0,
+      "auc": 0.43636363636363634,
+      "fold": 1,
+      "train_samples": 16,
+      "test_samples": 16,
+      "seconds": 1.7675492763519287
+    },
+    {
+      "accuracy": 0.3125,
+      "sensitivity": 0.0,
+      "specificity": 1.0,
+      "auc": 0.5818181818181818,
+      "fold": 2,
+      "train_samples": 16,
+      "test_samples": 16,
+      "seconds": 0.036626338958740234
+    }
+  ],
+  "mean": {
+    "accuracy": 0.3125,
+    "sensitivity": 0.0,
+    "specificity": 1.0,
+    "auc": 0.509090909090909
+  },
+  "std": {
+    "accuracy": 0.0,
+    "sensitivity": 0.0,
+    "specificity": 0.0,
+    "auc": 0.07272727272727272
+  },
+  "total_seconds": 1.804175615310669
+}

@@ -1,0 +1,54 @@
+{
+  "config": {
+    "graph_dir": "C:\\Users\\28439\\Desktop\\论文复现\\data\\graphs",
+    "label_file": "C:\\Users\\28439\\Desktop\\论文复现\\data\\labels.csv",
+    "output_dir": "results\\debug",
+    "folds": 2,
+    "epochs": 30,
+    "batch_size": 32,
+    "lr": 0.005,
+    "weight_decay": 0.0005,
+    "dropout": 0.15,
+    "hidden_channels": 64,
+    "out_channels": 32,
+    "seed": 42,
+    "device": "auto",
+    "limit_samples": null
+  },
+  "n_samples": 880,
+  "fold_metrics": [
+    {
+      "accuracy": 0.5363636363636364,
+      "sensitivity": 0.0,
+      "specificity": 1.0,
+      "auc": 0.5280408773678963,
+      "fold": 1,
+      "train_samples": 440,
+      "test_samples": 440,
+      "seconds": 7.798544883728027
+    },
+    {
+      "accuracy": 0.5386363636363637,
+      "sensitivity": 0.0,
+      "specificity": 1.0,
+      "auc": 0.5146951840535429,
+      "fold": 2,
+      "train_samples": 440,
+      "test_samples": 440,
+      "seconds": 6.1076295375823975
+    }
+  ],
+  "mean": {
+    "accuracy": 0.5375000000000001,
+    "sensitivity": 0.0,
+    "specificity": 1.0,
+    "auc": 0.5213680307107196
+  },
+  "std": {
+    "accuracy": 0.0011363636363636576,
+    "sensitivity": 0.0,
+    "specificity": 0.0,
+    "auc": 0.006672846657176712
+  },
+  "total_seconds": 13.906174421310425
+}

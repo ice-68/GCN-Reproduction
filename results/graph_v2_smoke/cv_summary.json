@@ -1,0 +1,78 @@
+{
+  "config": {
+    "graph_dir": "data\\graphs_v2",
+    "label_file": "C:\\Users\\28439\\Desktop\\论文复现\\data\\labels.csv",
+    "output_dir": "results\\graph_v2_smoke",
+    "folds": 2,
+    "epochs": 2,
+    "batch_size": 16,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "dropout": 0.3,
+    "hidden_channels": 64,
+    "out_channels": 32,
+    "seed": 42,
+    "device": "auto",
+    "limit_samples": 80,
+    "val_fraction": 0.0,
+    "patience": 10,
+    "drop_edge": 0.2,
+    "pool_ratio": 0.8
+  },
+  "n_samples": 80,
+  "fold_metrics": [
+    {
+      "accuracy": 0.6,
+      "sensitivity": 0.058823529411764705,
+      "specificity": 1.0,
+      "auc": 0.6956521739130433,
+      "fold": 1,
+      "best_epoch": 2,
+      "train_samples": 40,
+      "test_samples": 40,
+      "train_loss_history": [
+        0.6872211297353109,
+        0.6535381277402242
+      ],
+      "train_acc_history": [
+        0.475,
+        0.6
+      ],
+      "val_acc_history": [],
+      "seconds": 2.429835557937622
+    },
+    {
+      "accuracy": 0.575,
+      "sensitivity": 0.0,
+      "specificity": 0.9583333333333334,
+      "auc": 0.2734375,
+      "fold": 2,
+      "best_epoch": 2,
+      "train_samples": 40,
+      "test_samples": 40,
+      "train_loss_history": [
+        0.7038499712944031,
+        0.6964534918467203
+      ],
+      "train_acc_history": [
+        0.5,
+        0.6
+      ],
+      "val_acc_history": [],
+      "seconds": 0.21376729011535645
+    }
+  ],
+  "mean": {
+    "accuracy": 0.5874999999999999,
+    "sensitivity": 0.029411764705882353,
+    "specificity": 0.9791666666666667,
+    "auc": 0.4845448369565217
+  },
+  "std": {
+    "accuracy": 0.012500000000000011,
+    "sensitivity": 0.029411764705882353,
+    "specificity": 0.020833333333333315,
+    "auc": 0.21110733695652167
+  },
+  "total_seconds": 2.6436028480529785
+}

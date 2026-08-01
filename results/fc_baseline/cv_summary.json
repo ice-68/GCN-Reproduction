@@ -1,0 +1,72 @@
+{
+  "config": {
+    "fc_dir": "C:\\Users\\28439\\Desktop\\论文复现\\data\\processed",
+    "label_file": "C:\\Users\\28439\\Desktop\\论文复现\\data\\labels.csv",
+    "output_dir": "results\\fc_baseline",
+    "model": "svc",
+    "pca_components": 128,
+    "C": 2.0,
+    "folds": 5,
+    "seed": 42
+  },
+  "n_samples": 880,
+  "fold_metrics": [
+    {
+      "accuracy": 0.6306818181818182,
+      "sensitivity": 0.4878048780487805,
+      "specificity": 0.7553191489361702,
+      "auc": 0.6936948624805397,
+      "fold": 1,
+      "train_samples": 704,
+      "test_samples": 176
+    },
+    {
+      "accuracy": 0.6590909090909091,
+      "sensitivity": 0.4268292682926829,
+      "specificity": 0.8617021276595744,
+      "auc": 0.7158147379346134,
+      "fold": 2,
+      "train_samples": 704,
+      "test_samples": 176
+    },
+    {
+      "accuracy": 0.7272727272727273,
+      "sensitivity": 0.6419753086419753,
+      "specificity": 0.8,
+      "auc": 0.7850552306692656,
+      "fold": 3,
+      "train_samples": 704,
+      "test_samples": 176
+    },
+    {
+      "accuracy": 0.6988636363636364,
+      "sensitivity": 0.5185185185185185,
+      "specificity": 0.8526315789473684,
+      "auc": 0.7432098765432097,
+      "fold": 4,
+      "train_samples": 704,
+      "test_samples": 176
+    },
+    {
+      "accuracy": 0.7045454545454546,
+      "sensitivity": 0.5679012345679012,
+      "specificity": 0.8210526315789474,
+      "auc": 0.7834957764782327,
+      "fold": 5,
+      "train_samples": 704,
+      "test_samples": 176
+    }
+  ],
+  "mean": {
+    "accuracy": 0.6840909090909091,
+    "sensitivity": 0.5286058416139716,
+    "specificity": 0.8181410974244121,
+    "auc": 0.7442540968211723
+  },
+  "std": {
+    "accuracy": 0.03457982739705213,
+    "sensitivity": 0.07283091040721806,
+    "specificity": 0.0383961725425555,
+    "auc": 0.03625125005451752
+  }
+}

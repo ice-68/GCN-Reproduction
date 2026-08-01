@@ -1,0 +1,11 @@
+.idea/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+data/CC200/
+data/processed/
+data/graphs*/
+data/graphs/
+
+results/experiments/
